@@ -4,6 +4,8 @@ Standalone companion app for [Audio Hero](https://bommerts.com/audiohero/). Turn
 spare Windows PC into a streaming companion for Audio Hero, without installing the
 full app.
 
+![Audio Hero Companion settings page showing status, connected apps, active streams, connection details, and Home Assistant integration](docs/screenshot.png)
+
 ## Download
 
 Get the latest installer from the
